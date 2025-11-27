@@ -1,2 +1,1 @@
-# vinted-fullstack
 # vinted-backend
